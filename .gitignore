@@ -162,3 +162,6 @@ cython_debug/
 #.idea/
 
 
+
+# Outputs from early experiments (the real pipeline output IS committed)
+cache/experiment_*
