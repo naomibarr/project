@@ -133,8 +133,6 @@ The commit history shows how the project got here:
 
 ## AI use statement
 
-<!-- TODO (Naomi): rewrite this section in your own words before submitting. Keep the specifics. -->
-
 I used **Claude Code** (Anthropic's Claude Opus 5.5, in the Claude desktop app) as a coding
 assistant throughout this project, as the IST356 AI policy allows. I used it to:
 
