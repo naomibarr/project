@@ -53,8 +53,14 @@ long_df = long_df[["search_term", "fdcId", "description", "nutrientName", "unitN
 print("\nLONG shape (one row per food per nutrient):", long_df.shape)
 print(long_df.head(8))
 
+# FIX for the first attempt: pivot crashed with "Index contains duplicate
+# entries" because "Energy" appears twice per food (once in KCAL, once in kJ).
+# Putting the unit in the label makes every food + nutrient pair unique.
+# (pivot_table would NOT crash, but it would silently AVERAGE kcal and kJ.)
+long_df["nutrient"] = long_df["nutrientName"] + " (" + long_df["unitName"] + ")"
+
 # Reshape: one row per food, one column per nutrient (unit 3-5: pivot)
-wide_df = long_df.pivot(index="search_term", columns="nutrientName", values="value")
+wide_df = long_df.pivot(index="search_term", columns="nutrient", values="value")
 print("\nWIDE shape (one row per food):", wide_df.shape)
 print(wide_df.iloc[:, :6])
 
