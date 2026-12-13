@@ -1,16 +1,16 @@
-food,food_group
-spinach raw,Vegetables
-kale raw,Vegetables
-broccoli raw,Vegetables
-sweet potato raw,Vegetables
-lentils cooked,Legumes
-chickpeas cooked,Legumes
-black beans cooked,Legumes
-almonds,Nuts & Seeds
-chia seeds,Nuts & Seeds
-quinoa cooked,Whole Grains
-oats,Whole Grains
-blueberries raw,Fruits
-banana raw,Fruits
-salmon atlantic raw,Animal Protein
-egg whole raw,Animal Protein
+food,fdc_id,food_group
+spinach raw,168462,Vegetables
+kale raw,168421,Vegetables
+broccoli raw,170379,Vegetables
+sweet potato raw,168482,Vegetables
+lentils cooked,172421,Legumes
+chickpeas cooked,173757,Legumes
+black beans cooked,173735,Legumes
+almonds,170567,Nuts & Seeds
+chia seeds,170554,Nuts & Seeds
+quinoa cooked,168917,Whole Grains
+oats,173904,Whole Grains
+blueberries raw,171711,Fruits
+banana raw,173944,Fruits
+wild salmon raw,173686,Animal Protein
+egg whole raw,171287,Animal Protein
